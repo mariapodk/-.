@@ -36,5 +36,9 @@ Email рассылка увеличивает выручку:
 <img width="1084" height="492" alt="image" src="https://github.com/user-attachments/assets/78d72788-7de4-4981-b4d7-9ea412205bee" />
 
 
+Ссылка на ноутбук: https://docs.google.com/presentation/d/1BEODlbZ6qYyoL0Ul691QRrsXvjmBfrC2/edit?usp=sharing&ouid=104583287390324048497&rtpof=true&sd=true
+
+Ссылка на презентацию к проекту 
+https://docs.google.com/presentation/d/1BEODlbZ6qYyoL0Ul691QRrsXvjmBfrC2/edit?usp=sharing&ouid=104583287390324048497&rtpof=true&sd=true
 
 
