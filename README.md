@@ -29,6 +29,12 @@ Email рассылка увеличивает выручку:
 Кластеры 0, 3 (средний сегмент): средние показатели по тратам и чеку, умеренное число клиентов (3 164–5 935).
 
 Распределение данных по кластеру 
-<img width="1539" height="193" alt="image" src="https://github.com/user-attachments/assets/6c880f4c-82cb-4cf4-b70f-ef8c1cc84100" />
+<img width="1203" height="594" alt="image" src="https://github.com/user-attachments/assets/058bb5f7-63d9-4f4d-b861-27089f7c11e2" />
+
+Распределение клиентов по кластерам
+
+<img width="1084" height="492" alt="image" src="https://github.com/user-attachments/assets/78d72788-7de4-4981-b4d7-9ea412205bee" />
+
+
 
 
