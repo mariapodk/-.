@@ -17,7 +17,8 @@
 
 Построена модель склонности клиента к покупке.
 
-## Инструменты: Python
+## Инструменты:
+Python (pandas,sklearn,numpy,matplotlib,scipy),PowerPoint.
 
 ## Вывод:
 
